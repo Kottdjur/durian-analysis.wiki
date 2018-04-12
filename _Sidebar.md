@@ -6,4 +6,5 @@
 
 **Workflow**
    * [To do](https://github.com/Kottdjur/durian-analysis/wiki/to-do)
-   * [Log and notes](https://github.com/Kottdjur/durian-analysis/wiki/work-log-and-notes)
+   * [Work log](https://github.com/Kottdjur/durian-analysis/wiki/work-log-and-notes)
+   * [Helpful notes](https://github.com/Kottdjur/durian-analysis/wiki/Helpful-notes)
