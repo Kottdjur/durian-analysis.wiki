@@ -76,12 +76,14 @@ The analyses are listed in the order I should do them.
 1. **Canu**    ~ _17 h (4 cores)_    Genome assembly.
    * Input: FASTA or FASTQ, zipped is fine. Parameter genomeSize must be set. onSuccess can be used to set a command that is executed when Canu finishes.
    * Output: .report file with the log. The primary assembly is in .contigs.fasta. See [tutorial](http://canu.readthedocs.io/en/latest/tutorial.html#outputs) for more.
-1. **FastQC**    ~ _20 min_    Illumina read quality control.
+1. **FastQC**    ~ _20 min per file_    Illumina DNA and RNA read quality control.
    * Input: FASTQ, .gz is fine. Run on Uppmax. See [tutorial](https://wiki.hpcc.msu.edu/display/Bioinfo/FastQC+Tutorial).
    * Output: Quality assessment.
 1. **Trimmomatic**    ~ _50 min per file_    RNA, and possibly Illumina read trimming.
    * Input: FASTQ, .gz and .bz2 is fine. Find out if reads are paired or unpaired! Tutorial [here](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf).
    * Output: FASTQ, can be zipped with .gz.
+1. **FastQC**    ~ _20 min per file_    Illumina RNA read quality control.
+   * See previous info.
 1. Convert Canu output to FASTA.
 1. **QUAST**    ~ _1 h (2 cores)_    Genome assembly quality control.
    * Input: FASTA, .zip, .gz or .bz2 is fine. Can use a reference, such as the assembly from the paper. Run locally. Tutorial [here](http://quast.bioinf.spbau.ru/manual.html#sec2).
