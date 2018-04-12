@@ -6,6 +6,8 @@ I will use the data subset in folder `scaffold06`. This contains trimmed PacBio 
 
 `SRR6058604` contains Illumina reads from the same sample. These reads are also paired.
 
+File names containing 1P are paired forward reads, 1U unpaired forward reads, 2P paired reverse reads and 2U unpaired reverse reads. They are output from Trimmomatic.
+
 # Organization
 The sequence input/output of different analyses will go in `durian-analysis/analyses`, in folders sorted by date.
 
