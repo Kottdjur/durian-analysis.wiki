@@ -1,0 +1,3 @@
+# Project plan
+## Aim
+The aim of this project is to duplicate some of the analyses done in the paper "The draft genome of tropical fruit durian (_Durio zibethinus_). This includes assembling the genome from sequencing data and assembling a transcriptome. The question I hope to answer is whether genes responsible for production of sulphur compounds (one important component of the durian smell) are up-regulated compared to closely related species. Since I'm interested in phylogenies I also hope to have time to create a phylogenetic tree with the durian and some of its relatives.
