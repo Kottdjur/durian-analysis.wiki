@@ -10,4 +10,6 @@ Look at input/output formats for programs next, and start the first step.
 Elaborated on workflow, mainly input and output formats for the different steps.
 
 **2018-04-10**
-Sent the first batch script for the Canu assembly of PacBio reads. This will be done tuesday 17/4 because of maintenance on Uppmax.
+Sent the first batch script for the Canu assembly of PacBio reads. This will be finished tuesday 17/4 because of maintenance on Uppmax.
+
+**2018-04-12**
