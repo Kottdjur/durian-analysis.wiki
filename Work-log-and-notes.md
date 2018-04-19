@@ -16,3 +16,7 @@ Sent the first batch script for the Canu assembly of PacBio reads. This will be 
 Wrote more batch scripts. They all need specified input since that folder is unavailable for now, as well as proper module load commands.
 
 **2018-04-19** Since the Uppmax downtime was longer than expected the Canu script started today. It will be finished 20/4.
+
+Did FastQC quality control on the Illumina DNA reads. Since they had already been trimmed, the results looked good for both forward and reverse (1P and 2P) reads. The "kmer content" test failed, but that is an effect of the trimming that leads to low coverage in the end of reads, so this has no effect.
+
+Since the Illumina reads have good quality I will skip Trimmomatic and additional quality testing for the DNA, which means skipping step 3 and 4 in my plan.
