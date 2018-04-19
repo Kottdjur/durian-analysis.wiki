@@ -24,3 +24,5 @@ Since the Illumina reads have good quality I will skip Trimmomatic and additiona
 Did FastQC quality control on the trimmed and raw RNA data.
 
 For all FastQC analyses I did not use the batch script, since the program only took a few minutes to run.
+
+Started Trimmomatic on raw RNA reads.
