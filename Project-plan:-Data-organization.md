@@ -20,6 +20,8 @@ The RNA fastq files contain paired Illumina reads.
 
 The rest of the files (trimmed and raw) contain aril RNA.
 
+The reads come from two different varieties. All files starting with `SRR604` are Musang King. All files starting with `615` are Monthong.
+
 # Organization
 The input/output of different analyses will go in `durian-analysis/analyses`, in folders sorted by date.
 
