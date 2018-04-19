@@ -19,4 +19,4 @@ Wrote more batch scripts. They all need specified input since that folder is una
 
 Did FastQC quality control on the Illumina DNA reads. Since they had already been trimmed, the results looked good for both forward and reverse (1P and 2P) reads. The "kmer content" test failed, but that is an effect of the trimming that leads to low coverage in the end of reads, so this has no effect.
 
-Since the Illumina reads have good quality I will skip Trimmomatic and additional quality testing for the DNA, which means skipping step 3 and 4 in my plan.
+Since the Illumina reads have good quality I will skip Trimmomatic and additional quality testing for the DNA.
