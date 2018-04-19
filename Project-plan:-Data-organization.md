@@ -8,6 +8,18 @@ I will use the data subset in folder `scaffold06`. This contains trimmed PacBio 
 
 File names containing 1P are paired forward reads, 1U unpaired forward reads, 2P paired reverse reads and 2U unpaired reverse reads. They are output from Trimmomatic.
 
+## RNA data
+
+The RNA fastq files contain paired Illumina reads.
+
+`SRR6040092` contains leaf RNA.
+
+`SRR6040093` contains root RNA.
+
+`SRR6040096` contains stem RNA.
+
+The rest of the files (trimmed and raw) contain aril RNA.
+
 # Organization
 The input/output of different analyses will go in `durian-analysis/analyses`, in folders sorted by date.
 
