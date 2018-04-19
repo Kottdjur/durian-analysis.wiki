@@ -14,3 +14,5 @@ Sent the first batch script for the Canu assembly of PacBio reads. This will be 
 
 **2018-04-12**
 Wrote more batch scripts. They all need specified input since that folder is unavailable for now, as well as proper module load commands.
+
+**2018-04-19** Since the Uppmax downtime was longer than expected the Canu script started today. It will be finished 20/4.
