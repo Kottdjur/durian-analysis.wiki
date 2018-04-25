@@ -84,7 +84,6 @@ The analyses are listed in the order I should do them.
    * Output: FASTQ, can be zipped with .gz.
 1. **FastQC**    ~ _20 min per file_    Illumina RNA read quality control.
    * See previous info.
-1. Convert Canu output to FASTA.
 1. **QUAST**    ~ _1 h (2 cores)_    Genome assembly quality control.
    * Input: FASTA, .zip, .gz or .bz2 is fine. Can use a reference, such as the assembly from the paper. Run locally. Tutorial [here](http://quast.bioinf.spbau.ru/manual.html#sec2).
    * Output: Various formats. Make sure python matplotlib is installed for a pdf version.
