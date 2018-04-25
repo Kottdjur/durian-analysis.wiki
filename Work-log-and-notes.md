@@ -28,3 +28,5 @@ For all FastQC analyses I did not use the batch script, since the program only t
 Started Trimmomatic on raw RNA reads.
 
 **2018-04-25** Did FastQC quality control on my newly trimmed RNA sequences. The results were similar to the pre-trimmed reads I received.
+
+Ran QUAST on canu assembly using command `/sw/apps/bioinfo/quast/4.5.4/rackham/bin/quast.py -R reference_scaffold06.fasta -o /home/emos8710/durian-analysis/analyses/07_quast_canu_assembly /home/emos8710/durian-analysis/analyses/01_canu_pacbio_DNA/durian_pacbio.contigs.fasta`
