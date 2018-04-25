@@ -26,3 +26,5 @@ Did FastQC quality control on the trimmed and raw RNA data.
 For all FastQC analyses I did not use the batch script, since the program only took a few minutes to run.
 
 Started Trimmomatic on raw RNA reads.
+
+**2018-04-25** Did FastQC quality control on my newly trimmed RNA sequences. The results were similar to the pre-trimmed reads I received.
