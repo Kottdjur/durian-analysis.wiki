@@ -33,6 +33,6 @@ Ran QUAST on canu assembly using command `/sw/apps/bioinfo/quast/4.5.4/rackham/b
 
 From the results of QUAST my assembly looks pretty bad(?) but I will correct it with the Illumina reads.
 
-Did the BWA index in the `01_canu_pacbio_DNA folder`.
+Did the BWA index in the `01_canu_pacbio_DNA` folder.
 
 Ran the BWA alignment using a bash script.
