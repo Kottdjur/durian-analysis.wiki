@@ -41,3 +41,5 @@ Ran the BWA alignment using a bash script.
 Converted the SAM output from BWA to BAM with command `samtools view -b illumina_to_pacbio_align.sam > illumina_to_pacbio_align.bam`.
 
 Sorted the BAM file with command `samtools sort -T /home/emos8710/durian-analysis/analyses/09_bwa_DNA/temp/illumina_to_pacbio_align.sorted -o illumina_to_pacbio_align.sorted.bam illumina_to_pacbio_align.bam`.
+
+Indexed the sorted BAM file with command `samtools index illumina_to_pacbio_align.sorted.bam`.
