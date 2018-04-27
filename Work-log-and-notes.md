@@ -36,3 +36,6 @@ From the results of QUAST my assembly looks pretty bad(?) but I will correct it 
 Did the BWA index in the `01_canu_pacbio_DNA` folder.
 
 Ran the BWA alignment using a bash script.
+
+**2018-04-27**
+Converted the SAM output from BWA to SAM with command `samtools view -b illumina_to_pacbio_align.sam > illumina_to_pacbio_align.bam`
