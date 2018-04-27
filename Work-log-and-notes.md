@@ -38,6 +38,6 @@ Did the BWA index in the `01_canu_pacbio_DNA` folder.
 Ran the BWA alignment using a bash script.
 
 **2018-04-27**
-Converted the SAM output from BWA to SAM with command `samtools view -b illumina_to_pacbio_align.sam > illumina_to_pacbio_align.bam`.
+Converted the SAM output from BWA to BAM with command `samtools view -b illumina_to_pacbio_align.sam > illumina_to_pacbio_align.bam`.
 
 Sorted the BAM file with command `samtools sort -T /home/emos8710/durian-analysis/analyses/09_bwa_DNA/temp/illumina_to_pacbio_align.sorted -o illumina_to_pacbio_align.sorted.bam illumina_to_pacbio_align.bam`.
