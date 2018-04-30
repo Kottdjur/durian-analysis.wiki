@@ -45,3 +45,6 @@ Sorted the BAM file with command `samtools sort -T /home/emos8710/durian-analysi
 Indexed the sorted BAM file with command `samtools index illumina_to_pacbio_align.sorted.bam`.
 
 Started Pilon (with batch script) for correcting the Canu assembly with illumina reads.
+
+**2018-04-30**
+The pilon script failed because it ran out of memory (30Gb). Trying again with 40Gb.
