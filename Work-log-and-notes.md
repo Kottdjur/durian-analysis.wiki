@@ -47,4 +47,7 @@ Indexed the sorted BAM file with command `samtools index illumina_to_pacbio_alig
 Started Pilon (with batch script) for correcting the Canu assembly with illumina reads.
 
 **2018-04-30**
-The pilon script failed because it ran out of memory (30Gb). Trying again with 40Gb.
+The Pilon script failed because it ran out of memory (30GB). Trying again with 40GB.
+
+**2018-05-04**
+Finally got Pilon to finish successfully, with 35GB memory and 6 cores.
