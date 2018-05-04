@@ -53,3 +53,7 @@ The Pilon script failed because it ran out of memory (30GB). Trying again with 4
 Finally got Pilon to finish successfully, with 35GB memory and 6 cores.
 
 Ran Quast on corrected assembly with both the article assembly and my previous Canu assembly as reference.
+
+Used Bowtie2 to index the scaffold assembly from the article (my assembly is too bad for RNA mapping). Command: `bowtie2-build reference_scaffold06.fasta reference_scaffold06`.
+
+Started Tophat for aligning the RNA reads.
