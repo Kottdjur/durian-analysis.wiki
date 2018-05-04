@@ -52,4 +52,4 @@ The Pilon script failed because it ran out of memory (30GB). Trying again with 4
 **2018-05-04**
 Finally got Pilon to finish successfully, with 35GB memory and 6 cores.
 
-Ran Quast on corrected assembly with command `/sw/apps/bioinfo/quast/4.5.4/rackham/bin/quast.py -R /home/emos8710/durian-analysis/data/reference_scaffold06/reference_scaffold06.fasta -o /home/emos8710/durian-analysis/analyses/11_quast_corrected_DNA/ /home/emos8710/durian-analysis/analyses/10_pilon_corrected_DNA/corrected_DNA.fasta`.
+Ran Quast on corrected assembly with both the article assembly and my previous Canu assembly as reference.
