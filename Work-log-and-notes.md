@@ -57,3 +57,8 @@ Ran Quast on corrected assembly with both the article assembly and my previous C
 Used Bowtie2 to index the scaffold assembly from the article (my assembly is too bad for RNA mapping). Command: `bowtie2-build reference_scaffold06.fasta reference_scaffold06`.
 
 Started Tophat for aligning the RNA reads.
+
+**2018-05-07**
+Tophat finished successfully. Used samtools to sort the .bam output.
+
+Started Trinity with a batch script.
