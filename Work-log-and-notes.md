@@ -62,3 +62,8 @@ Started Tophat for aligning the RNA reads.
 Tophat finished successfully. Used samtools to sort the .bam output.
 
 Started Trinity with a batch script.
+
+**2018-05-08**
+The Trinity run got cancelled by Uppmax since the time ran out, restarted it with 15 h instead.
+
+Downloaded proteins from _Arabidopsis thaliana_ for genome annotation. Cleaned up some large files from my storage.
