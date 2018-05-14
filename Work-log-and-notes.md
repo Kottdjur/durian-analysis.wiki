@@ -72,3 +72,5 @@ Downloaded proteins from _Arabidopsis thaliana_ for genome annotation. Cleaned u
 Started step 2 in the Maker pipeline. Made a backup of the directory before running `fathom genome.ann genome.dna -categorize 1000`
 
 SNAP didn't work, so I only did the Augustus steps in the pipeline. The final results were moved into a directory in the data folder.
+
+Started eggNOG online on the protein and transcript files from maker. Using DIAMOND search method and default options.
