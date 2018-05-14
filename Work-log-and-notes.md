@@ -67,3 +67,6 @@ Started Trinity with a batch script.
 The Trinity run got cancelled by Uppmax since the time ran out, restarted it with 15 h instead.
 
 Downloaded proteins from _Arabidopsis thaliana_ for genome annotation. Cleaned up some large files from my storage.
+
+**2018-05-14**
+Started step 2 in the Maker pipeline. Made a backup of the directory before running `fathom genome.ann genome.dna -categorize 1000`
