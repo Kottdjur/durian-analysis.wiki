@@ -78,4 +78,4 @@ Started eggNOG online on the protein and transcript files from maker. Using DIAM
 Removed the DNA sequence from the .gff output from Maker (Kept a backup though). Started HTSeq with a batch script.
 
 **2018-05-16**
-Extracted the Musang King RNA reads from the tophat alignment and separated them into leaf, root, stem and aril.
+Extracted the Musang King RNA reads from the tophat alignment and separated them into leaf, root, stem and aril. Sorted by name. Ran HTSeq.
