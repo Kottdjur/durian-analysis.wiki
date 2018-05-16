@@ -76,3 +76,6 @@ SNAP didn't work, so I only did the Augustus steps in the pipeline. The final re
 Started eggNOG online on the protein and transcript files from maker. Using DIAMOND search method and default options.
 
 Removed the DNA sequence from the .gff output from Maker (Kept a backup though). Started HTSeq with a batch script.
+
+**2018-05-16**
+Extracted the Musang King RNA reads from the tophat alignment and separated them into leaf, root, stem and aril.
