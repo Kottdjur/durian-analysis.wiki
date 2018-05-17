@@ -79,3 +79,6 @@ Removed the DNA sequence from the .gff output from Maker (Kept a backup though).
 
 **2018-05-16**
 Extracted the Musang King RNA reads from the tophat alignment and separated them into leaf, root, stem and aril. Sorted by name. Ran HTSeq.
+
+**2018-05-17**
+Started differential analysis with DESeq2. I had to separate the counts from HTSeq into separate files for the different samples.
