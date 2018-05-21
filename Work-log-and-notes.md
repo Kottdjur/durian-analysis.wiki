@@ -82,3 +82,6 @@ Extracted the Musang King RNA reads from the tophat alignment and separated them
 
 **2018-05-17**
 Started differential analysis with DESeq2. I had to separate the counts from HTSeq into separate files for the different samples.
+
+**2018-05-21**
+Combined results from differential expression analysis with functional annotation.
